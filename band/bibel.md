@@ -54,6 +54,10 @@ lean woman in her 30s, natural face, short dark undercut, soot on cheekbones, bo
 lean weathered gunslinger in his early 40s, steampunk desert wanderer, hard piercing grey eyes, dark stubble, shoulder-length dark hair with grey streaks, worn wide-brimmed leather hat, long dusty dark duster coat, leather gun belt with a heavy brass steampunk revolver with copper coils and small pressure gauge, a small brass listening horn device clipped over one ear, calm, dangerous, silent
 ```
 
+### Kling Elements
+
+Alle vier Figuren sind in Kling als „Elements“ (Tag: Characters) angelegt: Ash Varnell, Gauge, Mira Kessel, Hollis. Je Element 4 Bilder (gewählte Referenz als Basis, plus 3 Dreiviertel-Ansichten). Für Clips mit Figuren: Video Generation → Modus „Omni reference“ → im Prompt `@` → Elements → Figur wählen, dann Szene beschreiben.
+
 ## Regeln für alle Inhalte
 
 - Ash singt nie in die Kamera und lächelt nie.
