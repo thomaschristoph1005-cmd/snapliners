@@ -21,3 +21,7 @@ Vom Nutzer freigegebene Variante je Szene (1 = linkes Bild im Paar, 2 = rechtes)
 | O | 3:07 | Ash fährt von hinten in den Dunst davon | 1 |
 
 Hinweis: v1-Shots 16, 17, 18 (Hände / Bahnsteig) bleiben erhalten und werden nicht neu erzeugt.
+
+## Achtung: Reihenfolge im Kling-Dialog „Select Image“
+
+Im Asset-Dialog (Image-to-Video → First frame → Asset) und in der Grid-Ansicht steht von jedem Bildpaar das **rechte** Bild (Variante 2) zuerst, dann das linke (Variante 1). In der Listenansicht ist es links = 1, rechts = 2. Beim ersten Durchlauf am 21.12. wurde das übersehen: Die Clips O, N, M, L, K, J, I wurden aus der jeweils **anderen** Variante erzeugt.
