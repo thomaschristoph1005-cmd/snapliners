@@ -27,8 +27,8 @@ Immer zusammen mit dem Stil-Block aus [`bildwelt.md`](bildwelt.md) verwenden. FÃ
 | --- | --- |
 | Ash | Runde 1, Variante 4 |
 | Gauge | Runde 1, Variante 4 |
-| Mira | Runde 2, Auswahl offen |
-| Hollis | Runde 2 (Revolverheld), Auswahl offen |
+| Mira | Runde 2, Variante 3 |
+| Hollis | Runde 2 (Revolverheld), Variante 2 |
 
 ### Ash Varnell
 
