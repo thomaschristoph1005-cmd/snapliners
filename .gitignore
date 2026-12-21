@@ -1,0 +1,13 @@
+# Medien liegen extern (oder per Git LFS)
+*.mp3
+*.wav
+*.flac
+*.mp4
+*.mov
+*.webm
+renders/
+clips/
+
+# System
+.DS_Store
+Thumbs.db
