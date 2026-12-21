@@ -5,7 +5,7 @@
 | Länge | 3:25 |
 | Tempo | ca. 90 BPM (ein Takt ≈ 2,7 s) |
 | Spotify | [Deeper than the fall](https://open.spotify.com/track/2t3nuTcVmIXrvCkW07JCbo) |
-| Status | veröffentlicht, Musikvideo in Arbeit |
+| Status | veröffentlicht, Musikvideo geschnitten (21.12.2026), Social-Clips fertig |
 
 ## Dateien
 

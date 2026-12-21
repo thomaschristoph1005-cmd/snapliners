@@ -23,7 +23,7 @@ Stimmung: atmosphärisch, mechanisch und doch organisch, angespannt, nachdenklic
 
 | Song | Status |
 | --- | --- |
-| [Deeper Than the Fall](songs/deeper-than-the-fall/) | veröffentlicht, Musikvideo in Arbeit |
+| [Deeper Than the Fall](songs/deeper-than-the-fall/) | veröffentlicht, Musikvideo fertig |
 
 ## Medien
 
