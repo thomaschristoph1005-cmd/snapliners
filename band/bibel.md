@@ -12,14 +12,23 @@ Jede Figur hat ein Erkennungsmerkmal, das in jeder Einstellung sichtbar bleibt. 
 | --- | --- | --- |
 | **Ash Varnell** | Stimme, Hauptfigur | Messingplatte am linken Wangenknochen, Brustklappe mit Uhrwerk-Herz |
 | **Gauge** | Maschinist, Beats | Schweißbrille auf der Stirn, riesige Pranken, Lederschürze |
-| **Mira Kessel** | Bläser, Jazz-Element | verbeultes Messing-Saxofon, das in den rechten Unterarm übergeht |
-| **Hollis** | Klang-Architekt | Geflecht aus Grammophon-Trichtern um den Kopf, Lupen-Brille |
+| **Mira Kessel** | Bläser, Jazz-Element | verbeultes Messing-Saxofon, über ein leichtes Messing-Exoskelett am rechten Unterarm mit Rohren verbunden |
+| **Hollis** | Klang-Architekt, Revolverheld | breitkrempiger Lederhut, langer Staubmantel, Messing-Revolver mit Kupferspulen, kleiner Messing-Hörtrichter am Ohr |
 
 Die Rollen geben jeder Figur eine Tätigkeit im Bild. Sie müssen nicht hörbar zu einer Stimme oder einem Instrument im Song passen.
 
 ## Referenz-Prompts
 
-Immer zusammen mit dem Stil-Block aus [`bildwelt.md`](bildwelt.md) verwenden.
+Immer zusammen mit dem Stil-Block aus [`bildwelt.md`](bildwelt.md) verwenden. Für Referenzbilder vorangestellt: `Character reference portrait, half-body, facing camera, plain dark rusted metal wall background.` Erzeugt in Kling Image 4.0, 2K, 3:4.
+
+### Gewählte Referenzen (Kling, Projekt „Default creation“)
+
+| Figur | Gewählt |
+| --- | --- |
+| Ash | Runde 1, Variante 4 |
+| Gauge | Runde 1, Variante 4 |
+| Mira | Runde 2, Auswahl offen |
+| Hollis | Runde 2 (Revolverheld), Auswahl offen |
 
 ### Ash Varnell
 
@@ -36,13 +45,13 @@ huge bald mechanic in his 50s, thick grey beard braided with copper wire, weldin
 ### Mira Kessel
 
 ```
-lean woman in her 30s, sharp face, short dark undercut, soot on cheekbones, dented brass saxophone fused into her right forearm with pipes and valves, worn grey military vest, fingerless gloves
+lean woman in her 30s, natural face, short dark undercut, soot on cheekbones, both arms natural and human, a light brass and leather exoskeleton brace strapped along her right forearm and hand, connected by thin copper pipes and small valves to a dented brass saxophone she holds, worn grey military vest, fingerless gloves, no robotic arm
 ```
 
 ### Hollis
 
 ```
-gaunt old man in his 70s, long white hair, multiple-lens magnifier spectacles, harness of small brass gramophone horns arranged around his head like a halo, long faded frock coat, ink-stained fingers holding a tuning fork
+lean weathered gunslinger in his early 40s, steampunk desert wanderer, hard piercing grey eyes, dark stubble, shoulder-length dark hair with grey streaks, worn wide-brimmed leather hat, long dusty dark duster coat, leather gun belt with a heavy brass steampunk revolver with copper coils and small pressure gauge, a small brass listening horn device clipped over one ear, calm, dangerous, silent
 ```
 
 ## Regeln für alle Inhalte
